@@ -1,0 +1,161 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * Design system — LocaFlash
+ * Deep forest green + near-black + brushed champagne.
+ */
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-surface: var(--surface);
+  --color-surface-foreground: var(--surface-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --shadow-elegant: 0 24px 60px -30px color-mix(in oklab, var(--foreground) 45%, transparent);
+  --ease-silk: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+:root {
+  --radius: 0.5rem;
+  --background: oklch(0.17 0.015 165);
+  --foreground: oklch(0.94 0.008 85);
+  --surface: oklch(0.215 0.025 165);
+  --surface-foreground: var(--foreground);
+  --card: oklch(0.255 0.04 165);
+  --card-glass: color-mix(in oklab, var(--card) 26%, transparent);
+  --card-foreground: var(--foreground);
+  --popover: oklch(0.215 0.025 165);
+  --popover-foreground: var(--foreground);
+  --primary: oklch(0.87 0.045 88);
+  --primary-foreground: var(--background);
+  --secondary: oklch(0.3 0.048 165);
+  --secondary-foreground: var(--foreground);
+  --muted: oklch(0.25 0.02 165);
+  --muted-foreground: oklch(0.8 0.01 85);
+  --accent: var(--primary);
+  --accent-foreground: var(--background);
+  --destructive: oklch(0.6 0.2 25);
+  --destructive-foreground: oklch(0.98 0 0);
+  --border: oklch(0.87 0.045 88 / 22%);
+  --input: oklch(0.87 0.045 88 / 40%);
+  --ring: oklch(0.87 0.045 88 / 65%);
+  --champagne-highlight: oklch(0.97 0.018 90);
+  --champagne-shade: oklch(0.76 0.05 85);
+  --gradient-champagne: linear-gradient(115deg, var(--champagne-shade), var(--primary) 24%, var(--champagne-highlight) 48%, var(--primary) 72%, var(--champagne-shade));
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.02em;
+  }
+}
+
+@utility eyebrow {
+  font-size: 0.6875rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.28em;
+  color: var(--color-primary);
+}
+
+@utility btn-base {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.875rem 1.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 300ms var(--ease-silk);
+}
+
+@utility btn-primary {
+  @apply btn-base;
+  background-color: transparent;
+  color: var(--color-primary);
+  box-shadow: inset 0 0 0 1px var(--color-primary);
+  &:hover {
+    background-color: color-mix(in oklab, var(--color-primary) 12%, transparent);
+  }
+}
+
+@utility btn-outline {
+  @apply btn-base;
+  background-color: transparent;
+  color: var(--color-primary);
+  box-shadow: inset 0 0 0 1px var(--color-input);
+  &:hover {
+    background-color: color-mix(in oklab, var(--color-primary) 8%, transparent);
+  }
+}
+
+@utility surface-card {
+  background-color: var(--card-glass);
+  backdrop-filter: blur(24px) saturate(1.1);
+  box-shadow: inset 0 0 0 1px var(--color-border);
+  border-radius: var(--radius-3xl);
+}
+
+@utility surface-band {
+  background-color: var(--card-glass);
+  backdrop-filter: blur(24px) saturate(1.1);
+}
+
+@utility reveal {
+  animation: reveal-up 0.9s var(--ease-silk) both;
+}
+
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
