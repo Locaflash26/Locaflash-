@@ -2,14 +2,14 @@ import carSuv from "@/assets/car-suv.jpg";
 import carSedan from "@/assets/car-sedan.jpg";
 import carElectric from "@/assets/car-electric.jpg";
 import heroCar from "@/assets/hero-car.jpg";
-import twingoPhoto from "@/assets/coquette-face-noflag.jpg.asset.json";
-import twingoLeft from "@/assets/coquette-side-noflag.jpg.asset.json";
-import twingoRight from "@/assets/coquette-front-noflag.jpg.asset.json";
-import twingoTrunk from "@/assets/coquette-trunk-noflag.jpg.asset.json";
-import silverMain from "@/assets/silver-face-noflag.jpg.asset.json";
-import silverSide from "@/assets/silver-side-noflag.jpg.asset.json";
-import silverTrunk from "@/assets/silver-trunk-near.jpg.asset.json";
-import silverFront from "@/assets/silver-front-noflag.jpg.asset.json";
+import twingoPhoto from "@/assets/coquette-face-noflag.jpg";
+import twingoLeft from "@/assets/coquette-side-noflag.jpg";
+import twingoRight from "@/assets/coquette-front-noflag.jpg";
+import twingoTrunk from "@/assets/coquette-trunk-noflag.jpg";
+import silverMain from "@/assets/silver-face-noflag.jpg";
+import silverSide from "@/assets/silver-side-noflag.jpg";
+import silverTrunk from "@/assets/silver-trunk-near.jpg";
+import silverFront from "@/assets/silver-front-noflag.jpg";
 
 export type Prices = { day: number; week: number; month: number };
 
