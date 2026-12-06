@@ -204,7 +204,7 @@ export const formatCHF = (value: number) =>
 export const company = {
   name: "LocaFlash",
   phone: "+41 79 656 13 18",
-  email: "contact@locaflash.ch",
+  email: "info.locaflash@gmail.com",
   address: "Renens - Vuarrens",
   locations: ["Renens", "Vuarrens"],
   owner: "Sepe Sandro",
