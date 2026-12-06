@@ -44,8 +44,8 @@ export const vehicles: Vehicle[] = [
     model: "Twingo",
     nickname: "Coquette",
     category: "Citadine",
-    image: twingoPhoto.url,
-    gallery: [twingoPhoto.url, twingoLeft.url, twingoRight.url, twingoTrunk.url],
+    image: twingoPhoto,
+    gallery: [twingoPhoto, twingoLeft, twingoRight, twingoTrunk],
     seats: 4,
     transmission: "Manuelle",
     fuel: "Essence",
@@ -77,8 +77,8 @@ export const vehicles: Vehicle[] = [
     power: "150 PS",
     seats: 5,
     gears: "6 vitesses",
-    image: silverMain.url,
-    gallery: [silverMain.url, silverSide.url, silverFront.url, silverTrunk.url],
+    image: silverMain,
+    gallery: [silverMain, silverSide, silverFront, silverTrunk],
     description:
       "Élégante par nature, pratique par caractère !\n\nSilver est une berline qui allie confort, espace et polyvalence. Avec sa robe grise et son allure sobre, elle offre une conduite agréable aussi bien en ville que sur les longs parcours.\n\nParfaite pour vos déplacements professionnels, vos sorties quotidiennes ou vos escapades à travers la Suisse.",
     features: [
